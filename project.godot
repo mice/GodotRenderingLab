@@ -1,0 +1,16 @@
+; Godot Rendering Lab -- intentionally no production game dependencies.
+config_version=5
+
+[application]
+config/name="Godot Rendering Lab"
+run/main_scene="res://scenes/asset_gallery/asset_gallery.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1200
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.1, 0.12, 0.16, 1)

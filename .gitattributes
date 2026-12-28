@@ -1,0 +1,9 @@
+*.glb binary
+*.png binary
+*.gd text eol=lf
+*.tres text eol=lf
+*.tscn text eol=lf
+*.import text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf

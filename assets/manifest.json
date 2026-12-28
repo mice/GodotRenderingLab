@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "meshes": [
+    {
+      "id": "triangle",
+      "path": "assets/meshes/primitives/triangle.glb",
+      "purpose": "non-indexed input; use exact fixture for actual draw semantics",
+      "surfaces": [
+        {
+          "slot": "default",
+          "vertices": 3,
+          "indices": 0,
+          "material": "opaque_red"
+        }
+      ],
+      "sha256": "504fadedbfae6500eff84984c710fd61bff84e03ba72b6fb46caeb48da810cd4"
+    },
+    {
+      "id": "quad_indexed",
+      "path": "assets/meshes/primitives/quad_indexed.glb",
+      "purpose": "indexed input",
+      "surfaces": [
+        {
+          "slot": "default",
+          "vertices": 4,
+          "indices": 6,
+          "material": "checker"
+        }
+      ],
+      "sha256": "a1cefb96cfd17ce0290c11d33513485cc7a0aa7a8f33ef2559c990acf68a680d"
+    },
+    {
+      "id": "quad_non_indexed",
+      "path": "assets/meshes/primitives/quad_non_indexed.glb",
+      "purpose": "visually identical non-indexed input",
+      "surfaces": [
+        {
+          "slot": "default",
+          "vertices": 6,
+          "indices": 0,
+          "material": "checker"
+        }
+      ],
+      "sha256": "708b5f970f80fdf68c942359919a7aa7ad834c112143e9f44bca26592eea20be"
+    },
+    {
+      "id": "cube",
+      "path": "assets/meshes/primitives/cube.glb",
+      "purpose": "24-vertex cube for instancing, sorting and occlusion",
+      "surfaces": [
+        {
+          "slot": "default",
+          "vertices": 24,
+          "indices": 36,
+          "material": "opaque_blue"
+        }
+      ],
+      "sha256": "94e423db09ef0303a938cfd742f8157914b8c3d484129964c27b0e484e032f4a"
+    },
+    {
+      "id": "sphere",
+      "path": "assets/meshes/primitives/sphere.glb",
+      "purpose": "low-poly sphere for lighting and transparency",
+      "surfaces": [
+        {
+          "slot": "default",
+          "vertices": 325,
+          "indices": 1584,
+          "material": "lit_neutral"
+        }
+      ],
+      "sha256": "ec56286d55d41f65be6361573fa39b604ba167dba84e4f5f0ae41e39374b1db2"
+    },
+    {
+      "id": "crate",
+      "path": "assets/meshes/models/crate.glb",
+      "purpose": "textured single-surface model",
+      "surfaces": [
+        {
+          "slot": "wood",
+          "vertices": 24,
+          "indices": 36,
+          "material": "crate"
+        }
+      ],
+      "sha256": "e7905d2992d4fc75ee76bbc1baabd0a5eb73452bc5b20aa70c326a2eabdd7b8c"
+    },
+    {
+      "id": "building",
+      "path": "assets/meshes/models/building.glb",
+      "purpose": "two material surfaces, walls and roof",
+      "surfaces": [
+        {
+          "slot": "walls",
+          "vertices": 24,
+          "indices": 36,
+          "material": "building_walls"
+        },
+        {
+          "slot": "roof",
+          "vertices": 18,
+          "indices": 24,
+          "material": "building_roof"
+        }
+      ],
+      "sha256": "d23bfee8146728430fe17123c317cc1531d0ee0dd444ad584297fe1bb0b32164"
+    },
+    {
+      "id": "tree",
+      "path": "assets/meshes/models/tree.glb",
+      "purpose": "opaque trunk and double-sided foliage cutout",
+      "surfaces": [
+        {
+          "slot": "trunk",
+          "vertices": 24,
+          "indices": 36,
+          "material": "tree_trunk"
+        },
+        {
+          "slot": "leaves",
+          "vertices": 8,
+          "indices": 12,
+          "material": "tree_leaves"
+        }
+      ],
+      "sha256": "3990d45588e9f9a979da53190dd8c06149a1d89c25daeac7dcb70c9316ea5ff2"
+    }
+  ],
+  "textures": [
+    {
+      "id": "uv_checker",
+      "path": "assets/textures/uv_checker.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA8",
+      "purpose": "UV tiling and sampling",
+      "sha256": "3b790adf645d0421734f503d0c57a391414785e778c68618a9daa758745aac34"
+    },
+    {
+      "id": "crate_albedo",
+      "path": "assets/textures/crate_albedo.png",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA8",
+      "purpose": "crate plank and bracing pattern",
+      "sha256": "c99a74a567652f338b5ab74e3961f686dd2a4557d4f1ea9510379bc265cea3de"
+    },
+    {
+      "id": "building_walls_albedo",
+      "path": "assets/textures/building_walls_albedo.png",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA8",
+      "purpose": "wall brick/window pattern",
+      "sha256": "2101e86f664a0df94e0cf143f4128c683d2ffa1531452353f6f27a11264044f9"
+    },
+    {
+      "id": "building_roof_albedo",
+      "path": "assets/textures/building_roof_albedo.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA8",
+      "purpose": "roof tile bands",
+      "sha256": "e0a79a7616e3786106b8159ad3c1d2efde20c144cd056f50521de1bf5d9c3ac8"
+    },
+    {
+      "id": "tree_trunk_albedo",
+      "path": "assets/textures/tree_trunk_albedo.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA8",
+      "purpose": "bark pattern",
+      "sha256": "07b175cede75440f26828b91a73f39033474d4a5d26b4fa56e63ddd693399900"
+    },
+    {
+      "id": "tree_leaves_alpha",
+      "path": "assets/textures/tree_leaves_alpha.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA8",
+      "purpose": "binary-alpha foliage silhouette",
+      "sha256": "6540df967f293d4ede4d1bb050881a183d5e0c0c77cc16a68836eed265039efc"
+    },
+    {
+      "id": "alpha_mask",
+      "path": "assets/textures/alpha_mask.png",
+      "width": 64,
+      "height": 64,
+      "format": "RGBA8",
+      "purpose": "binary alpha cutout",
+      "sha256": "16f56722f08233b4ba49ba6a220985e486552c1554dffea4f85fa2a5a39e3058"
+    },
+    {
+      "id": "alpha_gradient",
+      "path": "assets/textures/alpha_gradient.png",
+      "width": 128,
+      "height": 128,
+      "format": "RGBA8",
+      "purpose": "blended alpha gradient",
+      "sha256": "482f5b178bc1467ef1818351b78b39ebbc3723306b9bb8fa63661919c33472bb"
+    },
+    {
+      "id": "normal_waves",
+      "path": "assets/textures/normal_waves.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA8",
+      "purpose": "synthetic tangent-space normal map",
+      "sha256": "d56d287bd8bc3fd32120e5d72d5fec03d5a2e7ceb58bae32626c6ffebac8424f"
+    }
+  ],
+  "materials": [
+    {
+      "id": "opaque_red",
+      "path": "assets/materials/opaque_red.tres",
+      "albedo_texture": null,
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": true,
+      "double_sided": false,
+      "sha256": "e9a093d44ad3eb231cefa9462f6113191ef1540dc47d98f541bb6b20c0950330"
+    },
+    {
+      "id": "opaque_green",
+      "path": "assets/materials/opaque_green.tres",
+      "albedo_texture": null,
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": true,
+      "double_sided": false,
+      "sha256": "0676686f1938d00cbe49bc6deaa374f6efd5a70d150fc48be0ec3e5f8b62f788"
+    },
+    {
+      "id": "opaque_blue",
+      "path": "assets/materials/opaque_blue.tres",
+      "albedo_texture": null,
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": true,
+      "double_sided": false,
+      "sha256": "8fdb5436515166e63dafa44ae8548cc5e63613bca6d7f23d8276d96979bff729"
+    },
+    {
+      "id": "lit_neutral",
+      "path": "assets/materials/lit_neutral.tres",
+      "albedo_texture": null,
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": false,
+      "double_sided": false,
+      "sha256": "49e51c86a4b405b5ff1c289391ee5e3665211f5ae6dd25c20e219cb13fb01760"
+    },
+    {
+      "id": "checker",
+      "path": "assets/materials/checker.tres",
+      "albedo_texture": "uv_checker",
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": true,
+      "double_sided": true,
+      "sha256": "1bbd187aae7aa31def6908571e4db324fc260d3fa1899b0122f20285dd1d34b0"
+    },
+    {
+      "id": "crate",
+      "path": "assets/materials/crate.tres",
+      "albedo_texture": "crate_albedo",
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": false,
+      "double_sided": false,
+      "sha256": "897356f7198f69f0b71093565ae850b0065561818dae0d8b223368ad06daf4ed"
+    },
+    {
+      "id": "building_walls",
+      "path": "assets/materials/building_walls.tres",
+      "albedo_texture": "building_walls_albedo",
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": false,
+      "double_sided": false,
+      "sha256": "bf2c4d1bee204ba47beef308802a82ae87c3b9d247aabef92517f1059038995f"
+    },
+    {
+      "id": "building_roof",
+      "path": "assets/materials/building_roof.tres",
+      "albedo_texture": "building_roof_albedo",
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": false,
+      "double_sided": false,
+      "sha256": "31f9a69aebb5b419ec9e11647eb696bed86f37281bcfc702ad526ed6e29cbb62"
+    },
+    {
+      "id": "tree_trunk",
+      "path": "assets/materials/tree_trunk.tres",
+      "albedo_texture": "tree_trunk_albedo",
+      "normal_texture": null,
+      "alpha_mode": "opaque",
+      "unlit": false,
+      "double_sided": false,
+      "sha256": "e168df6b1b436f07a38c4392c25913fdf1aa31d576e51959db44eca028da6e31"
+    },
+    {
+      "id": "tree_leaves",
+      "path": "assets/materials/tree_leaves.tres",
+      "albedo_texture": "tree_leaves_alpha",
+      "normal_texture": null,
+      "alpha_mode": "cutout",
+      "unlit": false,
+      "double_sided": true,
+      "sha256": "24853c6a3bfd92c8672585e297f43840ec967372ad46db6634c25d2d710b7448"
+    },
+    {
+      "id": "alpha_cutout",
+      "path": "assets/materials/alpha_cutout.tres",
+      "albedo_texture": "alpha_mask",
+      "normal_texture": null,
+      "alpha_mode": "cutout",
+      "unlit": true,
+      "double_sided": true,
+      "sha256": "16543493ff05048d3ef07bf625662ed3aa83420288101989b53180a8e139719e"
+    },
+    {
+      "id": "alpha_gradient",
+      "path": "assets/materials/alpha_gradient.tres",
+      "albedo_texture": "alpha_gradient",
+      "normal_texture": null,
+      "alpha_mode": "blend",
+      "unlit": true,
+      "double_sided": true,
+      "sha256": "7353c0ee30c27e652d8f5146406f0afc9846f7a62265afe11e3738707515bf8b"
+    },
+    {
+      "id": "glass",
+      "path": "assets/materials/glass.tres",
+      "albedo_texture": null,
+      "normal_texture": null,
+      "alpha_mode": "blend",
+      "unlit": false,
+      "double_sided": true,
+      "sha256": "fac04c844d5438daeef141749181254046141039e242f7fd030715b6a1bb3bfb"
+    },
+    {
+      "id": "normal_test",
+      "path": "assets/materials/normal_test.tres",
+      "albedo_texture": "uv_checker",
+      "normal_texture": "normal_waves",
+      "alpha_mode": "opaque",
+      "unlit": false,
+      "double_sided": false,
+      "sha256": "a7d7698af17788cbd092569e2d339792da1fd61da881c043a2fce7b03c82e644"
+    }
+  ],
+  "exact_meshes": [
+    {
+      "id": "exact_triangle",
+      "path": "assets/meshes/exact/triangle.tres",
+      "primitive": "triangles",
+      "vertices": 3,
+      "indices": 0
+    },
+    {
+      "id": "exact_quad_indexed",
+      "path": "assets/meshes/exact/quad_indexed.tres",
+      "primitive": "triangles",
+      "vertices": 4,
+      "indices": 6
+    },
+    {
+      "id": "exact_quad_non_indexed",
+      "path": "assets/meshes/exact/quad_non_indexed.tres",
+      "primitive": "triangles",
+      "vertices": 6,
+      "indices": 0
+    },
+    {
+      "id": "exact_lines",
+      "path": "assets/meshes/exact/lines.tres",
+      "primitive": "lines",
+      "vertices": 4,
+      "indices": 0
+    },
+    {
+      "id": "exact_points",
+      "path": "assets/meshes/exact/points.tres",
+      "primitive": "points",
+      "vertices": 3,
+      "indices": 0
+    }
+  ]
+}
